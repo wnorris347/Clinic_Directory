@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- button ids -->
+    <item name="submit_button" type="id"/>
+    <item name="welcome" type="id"/>
+    <item name="logout" type="id"/>
+    <item name="list_view" type="id"/>
+    <item name="to_calendar" type="id"/>
+    <item name="return_home" type="id"/>
+    <item name="display" type="id"/>
+    <item name="btnLogin" type="id"/>
+    <item name="btnRegister" type="id"/>
+    <item name="btnEmsPage" type="id"/>
+    <item name="tuser" type="id"/>
+    <item name="temail" type="id"/>
+    <item name="radiogroup" type="id"/>
+    <item name="notification" type= "id"/>
+    <item name="btnDrTest" type= "id"/>
+    <item name="notifDisplay" type= "id"/>
+    <item name="toViewPatient" type="id"/>
+    <item name="viewPatientInfo" type="id"/>
+
+    <!-- ids for calendar -->
+    <item name="go_back" type="id"/>
+    <item name="go_forward" type="id"/>
+    <item name="dateDisplay" type="id"/>
+    <item name="calendar" type="id"/>
+    <item name="calendarRecyclerView" type="id"/>
+    <item name="monthYear" type="id"/>
+    <item name="cellDayText" type="id"/>
+    <item name="event_add" type="id"/>
+    <item name="submit_event" type="id"/>
+    <item name="new_event" type="id"/>
+    <item name="new_event_date" type="id"/>
+    <item name="new_event_time" type="id"/>
+    <item name="time_spinner" type="id"/>
+    <item name="eventCellText" type="id"/>
+    <item name="parentView" type="id"/>
+    <item name="hour_cell" type="id"/>
+    <item name="timeText" type="id"/>
+    <item name="monthDayText" type="id"/>
+    <item name="dayOfWeek" type="id"/>
+    <item name="eventListView" type="id"/>
+    <item name="hourListView" type="id"/>
+    <item name="weekView" type="id"/>
+    <item name="dailyView" type="id"/>
+
+    <!-- for the prescription list page -->
+    <item name="greeting" type="id"/>
+    <item name="prescriptionList" type="id"/>
+    <item name="request_button" type="id"/>
+    <item name="name" type="id"/>
+    <item name="dosage" type="id"/>
+    <item name="amount" type="id"/>
+    <!-- for the request a refill page -->
+    <item name="check_item" type="id"/>
+    <item name="submit_request" type="id"/>
+    <item name="add_location" type="id"/>
+    <item name="location_spinner" type="id"/>
+    <item name="prompt" type="id"/>
+    <item name="notifDispl" type ="id"/>
+
+    <!-- patient search resources -->
+    <item name="patient_name" type="id"/>
+    <item name="patient_parentView" type="id"/>
+
+    <!-- notification display resources -->
+    <item name="SCROLLER_ID" type="id"/>
+</resources>

@@ -1,0 +1,76 @@
+stages:
+  - mavenbuild
+  - maventest
+  - mavendeploy
+  - androidbuild
+  - androidtest
+  
+maven-build:            
+  stage: mavenbuild
+  tags:
+    - backend_tag      # <-- change to your runner's tag
+  script:
+    - cd Backend/CyHealth\ Backend/UserData/        # change 'Backend' to to where you have the pom.xml (do not add / in the beginning)
+    - mvn package       # maven package
+  only:
+    refs:
+      - main
+
+maven-test:             
+   stage: maventest
+   tags:
+     - backend_tag     # <-- change to your runner's tag
+   script:
+     - cd Backend/CyHealth\ Backend/UserData       # change 'Backend' to to where you have the pom.xml (do not add / in the beginning)
+     - mvn test         # maven test
+   artifacts:
+      paths:
+      - Backend/CyHealth\ Backend/UserData/target/*.jar
+   only:
+      refs:
+      - main
+
+auto-deploy:
+  stage: mavendeploy  #do make a stage with same name!
+  tags:
+   - backend_tag   #do have a runner with same tag
+  script:
+    - cd Backend/CyHealth\ Backend/UserData
+    - mvn package
+    - sudo mv target/*.jar /target/CyHealth.jar
+    - sudo systemctl stop system-web-demo
+    - sudo systemctl start system-web-demo
+  only:
+    refs:
+      - main
+
+
+android-build:
+  image: afirefly/android-ci:java17 # Docker image that has Android environments installed     gjandres/android-ci:latest
+  stage: androidbuild               # one of the stages listed above
+  tags:
+   - frontend_tag                    # change to your runner's tag
+  before_script:                    # enable gradlew
+    - export GRADLE_USER_HOME=`pwd`/.gradle
+    - chmod +x ./Frontend/gradlew
+  script:
+    - cd Frontend
+    - ./gradlew build               # gradle build
+  only:
+    refs:
+      - main
+
+android-test:
+   image: afirefly/android-ci:java17
+   stage: androidtest               # one of the stages listed above
+   tags:
+    - frontend_tag                   # change to your runner's tag
+   before_script:                   # enable gradlew
+     - export GRADLE_USER_HOME=`pwd`/.gradle
+     - chmod +x ./Frontend/gradlew
+   script:
+     - cd Frontend            
+     - ./gradlew test               # gradle test
+   only:
+    refs:
+      - main

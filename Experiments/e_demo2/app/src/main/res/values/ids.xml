@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- for the prescription list page -->
+    <item name="greeting" type="id"/>
+    <item name="prescriptionList" type="id"/>
+    <item name="request_button" type="id"/>
+    <item name="name" type="id"/>
+    <item name="dosage" type="id"/>
+    <item name="amount" type="id"/>
+
+    <!-- for the request a refill page -->
+    <item name="check_item" type="id"/>
+    <item name="submit_request" type="id"/>
+    <item name="add_location" type="id"/>
+    <item name="location_spinner" type="id"/>
+    <item name="prompt" type="id"/>
+</resources>

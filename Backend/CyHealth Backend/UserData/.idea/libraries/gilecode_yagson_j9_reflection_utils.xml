@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="gilecode.yagson.j9.reflection.utils" type="repository">
+    <properties maven-id="com.gilecode.yagson:j9-reflection-utils:1.0" />
+    <CLASSES>
+      <root url="jar://$MAVEN_REPOSITORY$/com/gilecode/yagson/j9-reflection-utils/1.0/j9-reflection-utils-1.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

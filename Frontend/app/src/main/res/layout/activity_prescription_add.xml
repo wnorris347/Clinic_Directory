@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_margin="30dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter Prescription Information:"
+        android:textSize="35sp"
+        android:gravity="center"/>
+
+    <EditText
+        android:id="@+id/name"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:textSize="20sp"
+        android:hint="Name"/>
+
+    <LinearLayout
+        android:layout_gravity="center"
+        android:layout_width="250dp"
+        android:layout_height="70dp"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/dosage"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textSize="20sp"
+            android:hint="Dosage"
+            />
+
+        <Spinner
+            android:id="@+id/unit"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"/>
+
+
+    </LinearLayout>
+
+    <Spinner
+        android:layout_gravity="center"
+        android:id="@+id/form_spinner"
+        android:layout_width="250dp"
+        android:layout_height="70dp"/>
+
+    <EditText
+        android:id="@+id/amount"
+        android:layout_gravity="center"
+        android:layout_width="250dp"
+        android:layout_height="70dp"
+        android:textSize="20sp"
+        android:hint="Amount"/>
+
+    <Button
+        android:id="@+id/submit"
+        android:layout_gravity="center"
+        android:layout_width="250dp"
+        android:layout_height="80dp"
+        android:text="@string/submit"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+</LinearLayout>

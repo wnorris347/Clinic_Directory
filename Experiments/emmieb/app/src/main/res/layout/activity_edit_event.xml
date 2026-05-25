@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".EditEventActivity"
+    android:layout_marginTop="100dp"
+    android:orientation="vertical"
+    >
+
+    <TextView
+        android:layout_width="250dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:text="@string/event_prompt"
+        android:textAlignment="center"
+        android:gravity="center"
+        android:textSize="30sp"
+        />
+
+    <EditText
+        android:id="@id/new_event"
+        android:layout_width="250dp"
+        android:layout_height="70dp"
+        android:layout_gravity="center"
+        android:textSize="20sp"
+        android:ems="10"
+        android:hint="@string/event_name_hint"
+        />
+
+    <EditText
+        android:id="@id/new_event_date"
+        android:layout_gravity="center"
+        android:layout_width="250dp"
+        android:layout_height="70dp"
+        android:inputType="date"
+        android:hint="@string/day_hint"
+        />
+
+    <LinearLayout
+        android:layout_width="250dp"
+        android:layout_height="70dp"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        >
+
+        <EditText
+            android:id="@id/new_event_time"
+            android:layout_gravity="center"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:inputType="time"
+            android:hint="@string/time_hint"
+            />
+
+        <Spinner
+            android:id="@id/time_spinner"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            />
+
+    </LinearLayout>
+
+    <Button
+        android:id="@id/submit_button"
+        android:layout_width="150dp"
+        android:layout_height="70dp"
+        android:text="@string/enter"
+        android:layout_gravity="center"
+        />
+
+</LinearLayout>

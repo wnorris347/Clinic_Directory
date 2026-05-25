@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">emmieb</string>
+
+    <string name="hello_world">Hello, world\!</string>
+    <!-- strings to be displayed on buttons -->
+    <string name="login">LOG IN</string>
+    <string name="logout">Log Out</string>
+    <string name="calendar">Check Appointments</string>
+    <string name="return_home">Back</string>
+    <string name="enter">ENTER</string>
+    <!-- hint strings -->
+    <string name="fname">Ex: John</string>
+    <string name="lname">Ex: Doe</string>
+    <string name="event_name_hint">Event Name</string>
+    <!-- strings for the calendar -->
+    <string name="event_prompt">Enter Event Information:</string>
+    <string name="day_hint">MM/dd/yyyy</string>
+    <string name="time_hint">00:00</string>
+    <string name="event">Event</string>
+    <string name="to_calendar">MONTHLY</string>
+    <string name="weekView">WEEKLY</string>
+    <string name="dailyView">DAILY</string>
+    <!-- dropdown menus and their items -->
+    <string-array name="am_or_pm">
+        <item>AM</item>
+        <item>PM</item>
+    </string-array>
+    <!-- days of the week for the calendar  -->
+    <string name="day1">MON</string>
+    <string name="day2">TUES</string>
+    <string name="day3">WED</string>
+    <string name="day4">THUR</string>
+    <string name="day5">FRI</string>
+    <string name="day6">SAT</string>
+    <string name="day7">SUN</string>
+    <string name="title_activity_weekly_view">WeeklyViewActivity</string>
+</resources>

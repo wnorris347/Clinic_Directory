@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CyHealthFrontend" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cardinal</item>
+        <item name="colorAccent">@color/lightGray</item>
+        <item name="android:textColor">@color/darkGray</item>
+        <item name="colorButtonNormal">@color/cardinal</item>
+        <item name="android:windowBackground">@color/lightGray</item>
+        <item name="imageButtonStyle">@style/LImageButton</item>
+    </style>
+
+    <style name="LImageButton">
+        <item name="android:backgroundTint">@color/lightGray</item>
+        <item name="android:tint">@color/darkGray</item>
+    </style>
+
+    <style name="Theme.CyHealthFrontend" parent="Base.Theme.CyHealthFrontend" />
+</resources>

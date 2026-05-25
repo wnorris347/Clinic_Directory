@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="submit_button" type="id"/>
+    <item name="fname" type="id"/>
+    <item name="lname" type="id"/>
+    <item name="welcome" type="id"/>
+    <item name="logout" type="id"/>
+    <item name="list_view" type="id"/>
+    <item name="to_calendar" type="id"/>
+    <item name="return_home" type="id"/>
+    <item name="display" type="id"/>
+    <!-- ids for calendar -->
+    <item name="go_back" type="id"/>
+    <item name="go_forward" type="id"/>
+    <item name="dateDisplay" type="id"/>
+    <item name="calendar" type="id"/>
+    <item name="calendarRecyclerView" type="id"/>
+    <item name="monthYear" type="id"/>
+    <item name="cellDayText" type="id"/>
+    <item name="event_add" type="id"/>
+    <item name="submit_event" type="id"/>
+    <item name="new_event" type="id"/>
+    <item name="new_event_date" type="id"/>
+    <item name="new_event_time" type="id"/>
+    <item name="time_spinner" type="id"/>
+    <item name="eventCellText" type="id"/>
+    <item name="parentView" type="id"/>
+    <item name="hour_cell" type="id"/>
+    <item name="timeText" type="id"/>
+    <item name="monthDayText" type="id"/>
+    <item name="dayOfWeek" type="id"/>
+    <item name="eventListView" type="id"/>
+    <item name="hourListView" type="id"/>
+    <item name="weekView" type="id"/>
+    <item name="dailyView" type="id"/>
+</resources>

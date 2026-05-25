@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="90dp"
+    android:orientation="horizontal"
+    android:id="@id/patient_parentView">
+
+        <!-- profile picture will go before the textview -->
+
+        <ImageView
+            android:id="@+id/pfp"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1.5"
+            android:contentDescription="profile picture"/>
+
+        <TextView
+            android:id="@id/patient_name"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="5"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:gravity="center|start"/>
+
+</LinearLayout>
